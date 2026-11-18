@@ -1,0 +1,38 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: hospital_interface_test
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: ${HOSPITAL_DB_PASSWORD:-HospitalDemoDB2026!}
+    ports:
+      - "5434:5432"
+    volumes:
+      - hospital_compose_data:/var/lib/postgresql/data
+      - ./docker/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U admin -d hospital_interface_test"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  web:
+    build: .
+    environment:
+      HOSPITAL_DB_HOST: db
+      HOSPITAL_DB_PORT: "5432"
+      HOSPITAL_DB_NAME: hospital_interface_test
+      HOSPITAL_DB_USER: admin
+      HOSPITAL_DB_PASSWORD: ${HOSPITAL_DB_PASSWORD:-HospitalDemoDB2026!}
+      AUTH_DB_PATH: /app/data/auth_users.db
+    ports:
+      - "8503:8501"
+    volumes:
+      - hospital_auth_data:/app/data
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  hospital_compose_data:
+  hospital_auth_data:

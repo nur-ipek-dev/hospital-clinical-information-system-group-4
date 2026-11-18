@@ -1,0 +1,133 @@
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+[data-testid="stMainBlockContainer"] {
+    padding-top: 3.5rem !important;
+    padding-bottom: 2rem !important;
+    max-width: 1050px !important;
+}
+
+/* =========================
+   HERO HEADER
+========================= */
+
+.hero-block {
+    margin: 0 0 1rem 0;
+    padding: 0;
+}
+
+.hero-caption {
+    font-size: 0.72rem;
+    font-weight: 650;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #70869E;
+    line-height: 1.35;
+    margin: 0 0 0.3rem 0;
+}
+
+.hero-title {
+    font-size: 1.7rem;
+    font-weight: 750;
+    letter-spacing: -0.035em;
+    line-height: 1.2;
+    color: #17365D;
+    margin: 0 0 0.3rem 0;
+}
+
+.hero-subtitle {
+    font-size: 0.93rem;
+    line-height: 1.45;
+    color: #526B86;
+    margin: 0;
+}
+
+/* =========================
+   SECTION HEADINGS
+========================= */
+
+[data-testid="stMain"] h3 {
+    font-size: 1.25rem !important;
+    font-weight: 650 !important;
+    line-height: 1.4 !important;
+    letter-spacing: -0.3px;
+    color: #17365D;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+[data-testid="stSidebarUserContent"] {
+    transform: translateY(-4rem);
+}
+
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"] {
+    gap: 0.55rem !important;
+}
+
+[data-testid="stSidebar"] h1 {
+    font-size: 2rem !important;
+    font-weight: 800 !important;
+    line-height: 1.2 !important;
+    letter-spacing: -0.5px !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] {
+    padding-top: 0 !important;
+}
+
+[data-testid="stSidebar"] label {
+    font-size: 0.9rem;
+}
+
+[data-testid="stSidebar"] hr {
+    margin-top: 0.45rem !important;
+    margin-bottom: 0.45rem !important;
+}
+
+/* =========================
+   FORMS
+========================= */
+
+[data-testid="stForm"] {
+    border: 1px solid #DCE6ED;
+    border-radius: 14px;
+    padding: 1rem 1.25rem !important;
+    background: #FFFFFF;
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+[data-testid="stTextInput"] input,
+[data-testid="stNumberInput"] input,
+[data-testid="stTextArea"] textarea {
+    border-radius: 8px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+[data-testid="stFormSubmitButton"] button {
+    border-radius: 9px;
+    font-weight: 600;
+    padding-left: 1.3rem;
+    padding-right: 1.3rem;
+}
+
+/* =========================
+   CONTENT SPACING
+========================= */
+
+[data-testid="stMain"] [data-testid="stVerticalBlock"] {
+    gap: 0.85rem;
+}
+
+[data-testid="stMain"] [data-testid="stCaptionContainer"] {
+    margin-top: 0.25rem !important;
+}

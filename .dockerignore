@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.git/
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+backups/
+CMPE341_Interface_Final.zip
