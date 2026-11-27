@@ -1,10 +1,14 @@
--- Additional integrity constraints for the hospital database
+
+-- Additional integrity constraints for the Hospital Clinical Information System
 
 ALTER TABLE patient
 ADD CONSTRAINT patient_email_unique UNIQUE (email);
 
 ALTER TABLE doctor
 ADD CONSTRAINT doctor_email_unique UNIQUE (email);
+
+ALTER TABLE doctor
+ALTER COLUMN department_id SET NOT NULL;
 
 ALTER TABLE department
 ADD CONSTRAINT department_name_unique UNIQUE (department_name);
