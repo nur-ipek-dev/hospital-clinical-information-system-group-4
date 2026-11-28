@@ -28,3 +28,7 @@ CHECK (test_status IN ('Pending', 'Completed', 'Cancelled'));
 ALTER TABLE prescription_item
 ADD CONSTRAINT prescription_duration_check
 CHECK (duration_days > 0);
+
+ALTER TABLE prescription_item
+ADD CONSTRAINT prescription_item_medication_unique
+UNIQUE (prescription_id, medication_id);
